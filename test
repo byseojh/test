@@ -1,0 +1,65 @@
+
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>플라잇 테스트 사이트</title>
+    <style>
+        body {
+            background: #111827;
+            color: white;
+            font-family: Arial, sans-serif;
+            text-align: center;
+            padding: 80px 20px;
+        }
+
+        .box {
+            background: #1f2937;
+            padding: 30px;
+            border-radius: 15px;
+            max-width: 400px;
+            margin: auto;
+        }
+
+        button {
+            background: #3b82f6;
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #2563eb;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="box">
+        <h1>🚀 플라잇 테스트 사이트</h1>
+        <p>GitHub Pages 연결 테스트</p>
+
+        <h2 id="count">0</h2>
+        <button onclick="increase()">클릭하기</button>
+
+        <p id="status">사이트 정상 작동 중</p>
+    </div>
+
+    <script>
+        let count = Number(localStorage.getItem("count")) || 0;
+
+        document.getElementById("count").textContent = count;
+
+        function increase() {
+            count++;
+
+            document.getElementById("count").textContent = count;
+            localStorage.setItem("count", count);
+        }
+    </script>
+
+</body>
+</html>
